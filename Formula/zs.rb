@@ -1,9 +1,9 @@
 class Zs < Formula
-  desc "Zero Shot CLI — instant AI text rewriting across 996 specialized lenses"
+  desc "Zero Shot CLI: instant AI text rewriting across 996 specialized lenses"
   homepage "https://zeroshot.now"
   url "https://zeroshot.now/download/zs.mjs"
-  version "2.5.0"
-  sha256 "578a99b01e169511113ee72a9749693d38f8f29c755fbc08a33752da13a87a11"
+  version "2.5.3"
+  sha256 "610e0fc7a028b1a06ae8b096d20b7a791f7710b12053503c89c58248e1fc3b03"
   license "MIT"
 
   depends_on "node"
